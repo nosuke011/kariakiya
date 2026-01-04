@@ -1,0 +1,2 @@
+ALTER TABLE `properties` ADD `visibility` enum('public','verified_only') DEFAULT 'public' NOT NULL;--> statement-breakpoint
+ALTER TABLE `users` ADD `isVerified` enum('true','false') DEFAULT 'false' NOT NULL;
